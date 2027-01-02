@@ -3,8 +3,8 @@
 ! Homepage: https://github.com/REIJI007/AdBlock-Rule-Collection
 ! LICENSE1: https://github.com/REIJI007/AdBlock-Rule-Collection/blob/main/LICENSE-GPL 3.0
 ! LICENSE2: https://github.com/REIJI007/AdBlock-Rule-Collection/blob/main/LICENSE-CC-BY-NC-SA 4.0
-! Generated: 2027-01-03 00:42:37 (UTC+8)
-! Total rules: 1092345
+! Generated: 2027-01-03 01:00:12 (UTC+8)
+! Total rules: 1092348
 
 ###-CookieConsentContainer
 ###ACCETTA_COOKIES
@@ -637227,6 +637227,7 @@ zzzyk.com###Tinfo
 ||dqldbdyqwgxay.website^
 ||dqlnwrulga.com^
 ||dqlrjkhbgtncp.space^
+||dqltuctexqzyr.website^
 ||dqlzwjdgsl.duckdns.org^
 ||dqmgvcgaghhww.online^
 ||dqnlyhbn.aicrely.com^
@@ -1081036,6 +1081037,7 @@ zzzyk.com###Tinfo
 ||xzumxlpjeasmc.website^
 ||xzutow.affordablelamps.com^
 ||xzv5vu7wl.com^
+||xzvnafcudmymc.online^
 ||xzwc138852132.nursinghomebehavioralhealth.org^
 ||xzwc5473861921.goasrv.com^
 ||xzwc6142490080.rottne.com^
@@ -1088561,6 +1088563,7 @@ zzzyk.com###Tinfo
 ||zionismbrook.com^
 ||zionpeace.co.za^
 ||zionsbancorp.tt.omtrdc.net^
+||zioowhkyammeo.online^
 ||zioxmo4foeo4dmv4.net.daraz.com^
 ||zioynaervpnht.space^
 ||zip.co/analytics
