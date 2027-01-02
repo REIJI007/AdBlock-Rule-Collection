@@ -3,8 +3,8 @@
 ! Homepage: https://github.com/REIJI007/AdBlock-Rule-Collection
 ! LICENSE1: https://github.com/REIJI007/AdBlock-Rule-Collection/blob/main/LICENSE-GPL 3.0
 ! LICENSE2: https://github.com/REIJI007/AdBlock-Rule-Collection/blob/main/LICENSE-CC-BY-NC-SA 4.0
-! Generated: 2027-01-02 23:53:48 (UTC+8)
-! Total rules: 702737
+! Generated: 2027-01-03 00:54:38 (UTC+8)
+! Total rules: 702760
 
 ###AC_ad
 ###AD_160
@@ -194900,6 +194900,7 @@ zzzyk.com###Tinfo
 ||5cnyo7i.xnboo8l32flmyyzo.cfd^
 ||5cogragptdcssakf.net.daraz.com^
 ||5cpbju1uqg1aeudr.gwyancancook.net.daraz.com^
+||5cqth3y7sj.com^
 ||5cyi6tp6h.com^
 ||5cyqzktkwh.com^
 ||5d0rac.ru^
@@ -195704,6 +195705,7 @@ zzzyk.com###Tinfo
 ||6392.sock-qa1.marketingcloudqaops.com^
 ||6392.view-qa1.sfmc-marketingqa.com^
 ||63b51241b6.com^
+||63bbv84j85wkim1.rest^
 ||63bxkz5h6rz5jw6kn4qf.rguyfk7eiek5pl89e.cyou^
 ||63dcf0124c.86c67c238d.com^
 ||63ef.com^*.js
@@ -197787,6 +197789,7 @@ zzzyk.com###Tinfo
 ||77l81wtfpj2wuj.cfd^
 ||77ot61.h7mfhwjzrpzjkq.cfd^
 ||77p1hebhdiwvih1q.net.daraz.com^
+||77uvcknb7v8ykve.cfd^
 ||77wye93uy1.com^
 ||77xl8efvneuhce35zh9ngxl7.cfd^
 ||77zdmt8yq.com^
@@ -221306,6 +221309,7 @@ zzzyk.com###Tinfo
 ||anattosprizer.cfd^
 ||anattospursier.com^
 ||anaudiaottawasjewish.cyou^
+||anbaanas.com^
 ||anbinh-finance.club^
 ||anc-whatsapp.com^
 ||ancaqswmuo.in^
@@ -235131,6 +235135,7 @@ zzzyk.com###Tinfo
 ||bdjs.guangyuanol.cn^
 ||bdjs.gushiju.net^
 ||bdjs.uimg.cn^
+||bdkphzskhdiyg.site^
 ||bdkscuti.com^
 ||bdkube-partner.net.daraz.com^
 ||bdkuth.smartbuyglasses.co.uk^
@@ -247631,6 +247636,7 @@ zzzyk.com###Tinfo
 ||bootsuk.tt.omtrdc.net^
 ||boottopyogis.qpon^
 ||bootyheroes.com//static/assets/img/banners/
+||bootymaungebolide.cyou^
 ||bootyregisteredcleared.com^
 ||boowellness.screenconnect.com^
 ||boowithout.com^
@@ -253418,6 +253424,7 @@ zzzyk.com###Tinfo
 ||calmjacket.com^
 ||calmnotice.site^
 ||calmorchid.info^
+||calmpencil.com^
 ||calmradio.actonservice.com^
 ||calms.net.daraz.com^
 ||calmstudent.com^
@@ -259578,6 +259585,7 @@ zzzyk.com###Tinfo
 ||castronic.tt-stage3.omtrdc.net^
 ||casual-sweetsite.com^
 ||casualcitrus.biz^
+||casualloaf.com^
 ||casuallotus.com^
 ||casualphysics.com^
 ||casualsbulwand.cyou^
@@ -303542,6 +303550,7 @@ zzzyk.com###Tinfo
 ||dbystollfree.net.daraz.com^
 ||dbyxtcim1rhba.cloudfront.net^
 ||dbzbsooqyib.com^
+||dbzejvsrghrpk.site^
 ||dbzgtg.infostrada.it^
 ||dbzhotfyrsqtu.online^
 ||dbzpek.nike.com^
@@ -325730,6 +325739,7 @@ zzzyk.com###Tinfo
 ||dzmycrwpwvurg.site^
 ||dznhlb.thezam.co.kr^
 ||dznrjqixfcvyb.space^
+||dzopfcahufplc.site^
 ||dzp.pl/cookie-info-js
 ||dzpk40da28.com^
 ||dzpnheknnjwmdh.com^
@@ -401348,6 +401358,7 @@ zzzyk.com###Tinfo
 ||hngen.lumanutrition.com^
 ||hnh.429men.com^
 ||hnhmwvomvllai.website^
+||hnhxfakcmejll.space^
 ||hniaji.someday-fashion.com^
 ||hnibej.transat.com^
 ||hnijgggjpzfrn.com^
@@ -419152,6 +419163,7 @@ zzzyk.com###Tinfo
 ||ipmskiipyqvba.space^
 ||ipn-app.hotdoc.com.au^
 ||ipncbqbnuwtol.site^
+||ipnrdpnemlxmr.website^
 ||ipodbaijialezenmewan.goasrv.com^
 ||ipodev1.go-static.info^
 ||ipogh.magicmolecule.com^
@@ -423122,6 +423134,7 @@ zzzyk.com###Tinfo
 ||jkkftxsojglyw.online^
 ||jkkgfilqhfxcd.website^
 ||jkkjt.wellnessbyglow.co^
+||jkkthmsdlvnwg.website^
 ||jkkupsyxzxpu.com^
 ||jklan.fishstrong.com^
 ||jklfhxxmxjcqi.space^
@@ -431497,6 +431510,7 @@ zzzyk.com###Tinfo
 ||kgithubtmoviehd.net.daraz.com^
 ||kgitlabr-es-1bectl.lib-ln-2.net.daraz.com^
 ||kgjbjnfgnnwea.online^
+||kgjfsoybiplyr.online^
 ||kgjks.rails.com^
 ||kgjuu9nqfzdgumso.net.daraz.com^
 ||kgkdmj.ekoi.it^
@@ -493138,6 +493152,7 @@ zzzyk.com###Tinfo
 ||mwebservicesnwebservicesge.lib-owebservices-1.net.daraz.com^
 ||mwed.jp/assets/packs/js/measurements/
 ||mwed.jp/i/acs.gif?
+||mweqciliqjsjj.space^
 ||mwf7.montecarlowellness.com^
 ||mwfyxvgvmijdv.site^
 ||mwhjmncborxmg.website^
@@ -522702,6 +522717,7 @@ zzzyk.com###Tinfo
 ||oyekjskrlapfl.website^
 ||oyeletmalted.rest^
 ||oyeuljbxouvlm.site^
+||oyfctgniuiahn.website^
 ||oyfubcxsssvwo.online^
 ||oygnbkpsfw.com^
 ||oygriuqguwqbi.website^
@@ -540845,6 +540861,7 @@ zzzyk.com###Tinfo
 ||ptlwmstc.com^
 ||ptlxskwprwfri.space^
 ||ptm.creditas.com^
+||ptmclqvbzsymd.com^
 ||ptmkgo.tsubakimoto.co.jp^
 ||ptmkgo.tsubakimoto.jp^
 ||ptmnd.com^
@@ -545846,6 +545863,7 @@ zzzyk.com###Tinfo
 ||qvwyvgqiiiblm.space^
 ||qvxnn.kulanikinis.com.au^
 ||qvxoxqvcprury.website^
+||qvyrmncndajtc.website^
 ||qvzbdw.johngreed.com^
 ||qvzrde.eusemfronteiras.com.br^
 ||qvzrde.mensagenscomamor.com^
@@ -561437,6 +561455,7 @@ zzzyk.com###Tinfo
 ||sawlive.tv/ad$important
 ||sawmdfmrnogeuh.com^
 ||sawpih.bambystore.it^
+||sawspilledminunet.cyou^
 ||sawttmoujczwb.site^
 ||sax*.sina.
 ||saxobank.tt.omtrdc.net^
@@ -576266,6 +576285,7 @@ zzzyk.com###Tinfo
 ||sirokataldea.com^
 ||sirondeauu.com^
 ||sirporno.xxx/js/analytics.js
+||sirrahsdolite.com^
 ||sirreekoodoo.com^
 ||sirsplajp.com^
 ||sirupedspitz.click^
@@ -672290,6 +672310,7 @@ zzzyk.com###Tinfo
 ||woclgf.buy123.com.tw^
 ||wocnb.org^
 ||wodbhyemduizu.space^
+||wodclrwzjtfyr.space^
 ||wodeshucheng5.com^*/0
 ||wodeshucheng5.com^*/1
 ||wodghgjowqiqj.space^
@@ -695250,6 +695271,7 @@ zzzyk.com###Tinfo
 ||ynlelovgdgcxx.site^
 ||ynlfpyeifc.com^
 ||ynlodkuuacugx.site^
+||ynltxlarpvrgq.online^
 ||ynlucjumrddkg.website^
 ||ynmxvsficbzpe.space^
 ||ynnboohinlxob.space^
@@ -699144,6 +699166,7 @@ zzzyk.com###Tinfo
 ||zimmerinc.tt.omtrdc.net^
 ||zimoccaengrave.shop^
 ||zimpolo.com^
+||zimrjpvthuhvi.online^
 ||zimuku.org/sp1.gif
 ||zimvlqwrtadmi.space^
 ||zimzar.site^
